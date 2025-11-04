@@ -20,6 +20,7 @@ public class AbstractFactoryDemo {
     }
 }
 
+// Product interfaces — define abstract types for UI components
 interface Button{
     void paint();
 }
@@ -66,7 +67,7 @@ interface UIFactory{
 }
 
 
-//concrete facctories
+//concrete factories
 class LightThemeFactory implements UIFactory{
     public Button createButton(){
         return new LightButton();
